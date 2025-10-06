@@ -1,0 +1,28 @@
+{
+  "name": "anonymous-trading-platform",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Privacy-preserving anonymous trading platform using FHEVM technology",
+  "keywords": ["fhevm", "privacy", "trading", "blockchain", "ethereum"],
+  "author": "Anonymous Trading Team",
+  "license": "MIT",
+  "scripts": {
+    "install:contracts": "cd contracts && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "install:all": "npm run install:contracts && npm run install:frontend",
+    "build:contracts": "cd contracts && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "build": "npm run build:contracts && npm run build:frontend",
+    "deploy:contracts": "cd contracts && npm run deploy",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test:contracts": "cd contracts && npm run test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/anonymous-trading-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/anonymous-trading-platform/issues"
+  },
+  "homepage": "https://github.com/your-username/anonymous-trading-platform#readme"
+}
